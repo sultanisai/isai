@@ -1,2 +1,2 @@
 # isai
-Personal GitHub profile README showcasing interests, notes, and ongoing projects.
+Personal GitHub profile README showcasing interests, progress learning Japanese, notes, and ongoing projects.
